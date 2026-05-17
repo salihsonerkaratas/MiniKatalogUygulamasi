@@ -4,7 +4,7 @@ Bu proje, Flutter ve Dart kullanılarak geliştirilmiş, modern tasarıma sahip 
 
 ---
 
-!!Kullanılan Teknolojiler!!
+!! Kullanılan Teknolojiler !!
 
 **Flutter SDK:** Kararlı Sürüm 3.41.9
 **Dart Dili:** Güvenli ve modern veri tipleriyle entegre
@@ -12,7 +12,7 @@ Bu proje, Flutter ve Dart kullanılarak geliştirilmiş, modern tasarıma sahip 
 
 ---
 
-!! Uygulamayı Çalıştırma Adımları!!
+!! Uygulamayı Çalıştırma Adımları !!
 
 Uygulamayı yerel makinenizde veya emülatörünüzde çalıştırmak için aşağıdaki adımları sırasıyla uygulayabilirsiniz:
 
