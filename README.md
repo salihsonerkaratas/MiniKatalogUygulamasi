@@ -19,7 +19,7 @@ Uygulamayı yerel makinenizde veya emülatörünüzde çalıştırmak için aşa
 1. Gereksinimleri Kontrol Edin:
    Bilgisayarınızda Flutter SDK'nın kurulu olduğundan ve `flutter doctor` komutunun hata vermediğinden emin olun.
 
-2. Proje Dizinine Gidin:
+2. Proje Klasörüne Gidin:
    Terminali açın ve projenin ana klasörüne gidin:
    ```bash
    cd mini_katalog_uygulamasi
